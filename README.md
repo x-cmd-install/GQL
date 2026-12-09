@@ -48,12 +48,12 @@ Total: **18,590** lines of code across **126** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 1 | 1 | 0 | 0 | 1 | 11 |
-| last720d | 2024-12-18 | 11 | 1 | 0 | 2 | 1 | 127 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 1 | 1 | 0 | 0 | 1 | 11 |
+| last720d | 2024-12-19 | 10 | 1 | 0 | 2 | 1 | 122 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for GQL lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:34:28Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:21:24Z._
